@@ -1,131 +1,55 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Landing Page</title>
-
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: Arial, sans-serif;
-    }
-
-    body {
-      line-height: 1.6;
-      color: #333;
-    }
-
-    /* Hero Section */
-    .hero {
-      height: 100vh;
-      background: linear-gradient(to right, #4facfe, #00f2fe);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      color: white;
-      flex-direction: column;
-      padding: 20px;
-    }
-
-    .hero h1 {
-      font-size: 3rem;
-      margin-bottom: 10px;
-    }
-
-    .hero p {
-      font-size: 1.2rem;
-      margin-bottom: 20px;
-    }
-
-    .btn {
-      padding: 12px 25px;
-      background: white;
-      color: #333;
-      border: none;
-      border-radius: 25px;
-      cursor: pointer;
-      font-weight: bold;
-      transition: 0.3s;
-    }
-
-    .btn:hover {
-      background: #333;
-      color: white;
-    }
-
-    /* Features Section */
-    .features {
-      padding: 60px 20px;
-      text-align: center;
-    }
-
-    .features h2 {
-      margin-bottom: 30px;
-      font-size: 2rem;
-    }
-
-    .cards {
-      display: flex;
-      justify-content: center;
-      gap: 20px;
-      flex-wrap: wrap;
-    }
-
-    .card {
-      width: 250px;
-      padding: 20px;
-      border-radius: 10px;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    }
-
-    /* Footer */
-    footer {
-      text-align: center;
-      padding: 20px;
-      background: #f4f4f4;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <link rel="stylesheet" href="landing.css">
 </head>
-
 <body>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <h1>Welcome to My Website</h1>
-    <p>Build beautiful landing pages with HTML & CSS</p>
-    <button class="btn">Get Started</button>
-  </section>
+    <nav class="navbar">
+        <div class="logo">MyBrand</div>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
 
-  <!-- Features -->
-  <section class="features">
-    <h2>Features</h2>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Build Your Dream Website</h1>
+            <p>Create modern and responsive websites using HTML and CSS.</p>
+            <a href="#" class="btn">Get Started</a>
+        </div>
+    </section>
 
-    <div class="cards">
-      <div class="card">
-        <h3>Fast</h3>
-        <p>Optimized for speed and performance.</p>
-      </div>
+    <section class="features">
+        <h2>Our Features</h2>
 
-      <div class="card">
-        <h3>Responsive</h3>
-        <p>Works on all devices perfectly.</p>
-      </div>
+        <div class="feature-container">
+            <div class="card">
+                <h3>Fast</h3>
+                <p>Optimized for speed and smooth performance.</p>
+            </div>
 
-      <div class="card">
-        <h3>Simple</h3>
-        <p>Clean and easy to customize design.</p>
-      </div>
-    </div>
-  </section>
+            <div class="card">
+                <h3>Responsive</h3>
+                <p>Looks great on mobile, tablet, and desktop.</p>
+            </div>
 
-  <!-- Footer -->
-  <footer>
-    <p>© 2026 My Landing Page. All rights reserved.</p>
-  </footer>
+            <div class="card">
+                <h3>Modern</h3>
+                <p>Clean design with a professional appearance.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MyBrand. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
